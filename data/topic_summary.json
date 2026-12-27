@@ -1,0 +1,37 @@
+{
+  "dataset_snapshot": {
+    "archived_dives": 160,
+    "recorded_prompts": 1119,
+    "recorded_100pt_samples": 369,
+    "topic_count": 15,
+    "upstream_source": "https://github.com/imdehydrated/krillion-dataset",
+    "upstream_license": "CC BY 4.0",
+    "known_upstream_gaps": [148, 152],
+    "notes": "Counts reflect recorded prompts and 100-point sample coverage compiled on Krillion Index (https://krillionindex.com/topics/). Upstream dives #148 and #152 were never published and are not backfilled."
+  },
+  "scoring_rules": {
+    "rounds_per_dive": 7,
+    "seconds_per_question": 25,
+    "meters_per_point": 10,
+    "max_score": 700,
+    "max_depth_meters": 7000,
+    "valid_round_tiers": [100, 85, 60, 30, 15, 10, 0]
+  },
+  "topics": [
+    {"slug": "places", "name": "Places", "recorded_prompts": 193, "recorded_100pt_samples": 48},
+    {"slug": "film-television-and-fiction", "name": "Film, television and fiction", "recorded_prompts": 122, "recorded_100pt_samples": 35},
+    {"slug": "food", "name": "Food", "recorded_prompts": 115, "recorded_100pt_samples": 25},
+    {"slug": "animals", "name": "Animals", "recorded_prompts": 101, "recorded_100pt_samples": 32},
+    {"slug": "other-topics", "name": "Other topics", "recorded_prompts": 101, "recorded_100pt_samples": 52},
+    {"slug": "technology-and-products", "name": "Technology and products", "recorded_prompts": 100, "recorded_100pt_samples": 44},
+    {"slug": "sports", "name": "Sports", "recorded_prompts": 72, "recorded_100pt_samples": 28},
+    {"slug": "people", "name": "People", "recorded_prompts": 55, "recorded_100pt_samples": 27},
+    {"slug": "nature-and-science", "name": "Nature and science", "recorded_prompts": 54, "recorded_100pt_samples": 10},
+    {"slug": "language-and-words", "name": "Language and words", "recorded_prompts": 50, "recorded_100pt_samples": 15},
+    {"slug": "brands-and-companies", "name": "Brands and companies", "recorded_prompts": 48, "recorded_100pt_samples": 23},
+    {"slug": "games", "name": "Games", "recorded_prompts": 39, "recorded_100pt_samples": 10},
+    {"slug": "music", "name": "Music", "recorded_prompts": 35, "recorded_100pt_samples": 7},
+    {"slug": "history", "name": "History", "recorded_prompts": 23, "recorded_100pt_samples": 10},
+    {"slug": "chemistry", "name": "Chemistry", "recorded_prompts": 11, "recorded_100pt_samples": 3}
+  ]
+}
