@@ -1,0 +1,16 @@
+slug,topic_name,recorded_prompts,recorded_100pt_samples,share_pct,sample_coverage_pct
+places,Places,193,48,17.25,24.87
+film-television-and-fiction,"Film, television and fiction",122,35,10.90,28.69
+food,Food,115,25,10.28,21.74
+animals,Animals,101,32,9.03,31.68
+other-topics,Other topics,101,52,9.03,51.49
+technology-and-products,Technology and products,100,44,8.94,44.00
+sports,Sports,72,28,6.43,38.89
+people,People,55,27,4.92,49.09
+nature-and-science,Nature and science,54,10,4.83,18.52
+language-and-words,Language and words,50,15,4.47,30.00
+brands-and-companies,Brands and companies,48,23,4.29,47.92
+games,Games,39,10,3.49,25.64
+music,Music,35,7,3.13,20.00
+history,History,23,10,2.06,43.48
+chemistry,Chemistry,11,3,0.98,27.27
